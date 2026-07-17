@@ -1,0 +1,61 @@
+.team-matches-container {
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.team-data-container {
+  width: 100%;
+  max-width: 1100px;
+}
+
+.team-banner {
+  width: 100%;
+}
+
+.latest-heading {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 24px;
+}
+
+.recent-matches-list {
+  list-style-type: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.rcb {
+  background: linear-gradient(#a4261d, #1e293b);
+}
+
+.kkr {
+  background: linear-gradient(#5755a7, #1e293b);
+}
+
+.kxp {
+  background: linear-gradient(#d91c1f, #1e293b);
+}
+
+.csk {
+  background: linear-gradient(#f7db00, #1e293b);
+}
+
+.rr {
+  background: linear-gradient(#da237b, #1e293b);
+}
+
+.mi {
+  background: linear-gradient(#13418b, #1e293b);
+}
+
+.sh {
+  background: linear-gradient(#f26d22, #1e293b);
+}
+
+.dc {
+  background: linear-gradient(#4f5db0, #1e293b);
+}
